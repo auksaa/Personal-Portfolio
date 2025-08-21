@@ -52,7 +52,7 @@ export const Banner = () => {
                 <Row className='align-items-center'>
                     <Col xs={12} md={6} xl={7}>
                         <span className="tagline">Welcome to my Portfolio</span>
-                        <h1>{`Hi I am Sa'adat`}<span className='wrap'>{text}</span></h1>
+                        <h1>{`Hi I am Sa'adat `}<span className='wrap'>{text}</span></h1>
                         <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. 
                             Accusantium, deserunt labore in quo nemo ullam ratione quasi sit 
                             consectetur dolorum ipsum repudiandae modi porro ipsam, 
